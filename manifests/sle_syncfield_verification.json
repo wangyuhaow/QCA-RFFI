@@ -1,0 +1,48 @@
+{
+  "manifest_sha256": "279bc482480791bc22bf68e8aeae0f403c26ef143ab1bf6d74504412e72bf2eb",
+  "sources": 84,
+  "development_packets": {
+    "registration": 1536,
+    "fit": 3808,
+    "calibration": 4608,
+    "validation": 4608
+  },
+  "minimum_reserved_candidates": 155,
+  "reserved_evaluation_quota": 8064,
+  "test_waveforms_read": 8064,
+  "test_scores": 282240,
+  "reserved_overlap_with_excluded_keys": 0,
+  "active_reservation_sha256": "b5e65db2aea32c96f1cb4aa983c31a977f08f8522018497901d1374fe85614d1",
+  "reserved_fraction": [
+    0.53,
+    0.67
+  ],
+  "exception_windows": {
+    "10.30/n210-2/10": {
+      "reason": "historical_unknown_query_starts_before_ordinal_window",
+      "eligible_index_range": [
+        1847,
+        2577
+      ],
+      "eligible_fraction": [
+        0.35403488594977955,
+        0.49396204715353653
+      ],
+      "historical_query_start": 741289615
+    }
+  },
+  "minimum_by_date": {
+    "10.12": {
+      "known": 399,
+      "unknown": 531
+    },
+    "10.26": {
+      "known": 155,
+      "unknown": 490
+    },
+    "10.30": {
+      "known": 176,
+      "unknown": 257
+    }
+  }
+}

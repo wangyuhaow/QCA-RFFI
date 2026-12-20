@@ -1,0 +1,180 @@
+{
+  "dataset": "robust6g",
+  "root": "rf_fingerprinting_migration.zip (Zenodo 10.5281/zenodo.14801935)",
+  "registration_per_device_receiver": 32,
+  "directions": [
+    [
+      "R01",
+      "R02"
+    ],
+    [
+      "R01",
+      "R03"
+    ],
+    [
+      "R02",
+      "R01"
+    ],
+    [
+      "R02",
+      "R03"
+    ],
+    [
+      "R03",
+      "R01"
+    ],
+    [
+      "R03",
+      "R02"
+    ]
+  ],
+  "roles": {
+    "fit": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "dev_registration": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "dev_calibration": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "dev_genuine": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "dev_unknown": [
+      17,
+      18
+    ],
+    "final_registration": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "final_calibration": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "final_genuine": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "final_unknown": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "calibration": "median_lam075 (main manuscript); lam050 legacy dev pre-reg reference",
+  "distance_m": 1.0,
+  "unused_robust_distances": [
+    0.5,
+    1.5
+  ],
+  "fit_strategy": "encoder fitted on fit donors only; normalize and learn from fit only",
+  "final_query_waveforms_read": 10368,
+  "scores_computed": 1327104,
+  "final_query_entries_are_intervals": false,
+  "development_sha256": "dc741cabbf6dc6d2fd56a33dfd297357ad8b43ffaa998facf623a9d03151dd5b",
+  "final_sha256": "262bad53f5af58db95334cd202df95df32851f315ad8678814074bf3ff7608ed",
+  "counts_by_role_receiver": {
+    "fit": {
+      "R01": 6000,
+      "R02": 6000,
+      "R03": 6000
+    },
+    "dev_registration": {
+      "R01": 192,
+      "R02": 192,
+      "R03": 192
+    },
+    "dev_calibration": {
+      "R01": 576,
+      "R02": 576,
+      "R03": 576
+    },
+    "dev_genuine": {
+      "R01": 1728,
+      "R02": 1728,
+      "R03": 1728
+    },
+    "dev_unknown": {
+      "R01": 576,
+      "R02": 576,
+      "R03": 576
+    },
+    "final_registration": {
+      "R01": 192,
+      "R02": 192,
+      "R03": 192
+    },
+    "final_calibration": {
+      "R01": 576,
+      "R02": 576,
+      "R03": 576
+    },
+    "final_genuine": {
+      "R01": 1728,
+      "R02": 1728,
+      "R03": 1728
+    },
+    "final_unknown": {
+      "R01": 1728,
+      "R02": 1728,
+      "R03": 1728
+    }
+  },
+  "count_unit_by_role": {
+    "fit": "packet",
+    "dev_registration": "packet",
+    "dev_calibration": "packet",
+    "dev_genuine": "packet",
+    "dev_unknown": "packet",
+    "final_registration": "packet",
+    "final_calibration": "packet",
+    "final_genuine": "packet",
+    "final_unknown": "packet"
+  },
+  "official_dataset_url": "https://zenodo.org/records/14801935",
+  "official_dataset_doi": "https://doi.org/10.5281/zenodo.14801935",
+  "official_archive_md5": "20fc3f4a2f17d6693f2bc77c1d370fc2",
+  "official_paper_doi": "https://doi.org/10.1109/EuCNC/6GSummit68295.2026.11577304",
+  "anti_shortcut_slice": "[0:576]"
+}

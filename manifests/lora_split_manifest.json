@@ -1,0 +1,142 @@
+{
+  "dataset": "lora",
+  "root": "LoRa_RFF_DiffReceivers (OSU NetSTAR Lab public dataset)",
+  "registration_per_device_receiver": 32,
+  "directions": [
+    [
+      "Recv1",
+      "Recv2"
+    ],
+    [
+      "Recv2",
+      "Recv1"
+    ]
+  ],
+  "roles": {
+    "fit": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "dev_registration": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "dev_calibration": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "dev_genuine": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "dev_unknown": [
+      14,
+      15
+    ],
+    "final_registration": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "final_calibration": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "final_genuine": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "final_unknown": [
+      21,
+      22,
+      23,
+      24,
+      25
+    ]
+  },
+  "calibration": "median_lam075 (main manuscript); lam050 legacy dev pre-reg reference",
+  "distance_m": null,
+  "unused_robust_distances": [],
+  "fit_strategy": "encoder fitted on fit donors only; normalize and learn from fit only",
+  "final_query_waveforms_read": 169,
+  "scores_computed": 5408,
+  "final_query_entries_are_intervals": true,
+  "development_sha256": "b45a1a9b76488058e79fbe4ad24a78d252f9926a321283434deb47ee7cb56dec",
+  "final_sha256": "68507deb31be3be30f3817c04a89f44054a8db224c8d3bde4aa0c6fb0c4fb9eb",
+  "counts_by_role_receiver": {
+    "fit": {
+      "Recv1": 256,
+      "Recv2": 256
+    },
+    "dev_registration": {
+      "Recv1": 160,
+      "Recv2": 160
+    },
+    "dev_calibration": {
+      "Recv1": 35,
+      "Recv2": 34
+    },
+    "dev_genuine": {
+      "Recv1": 42,
+      "Recv2": 43
+    },
+    "dev_unknown": {
+      "Recv1": 17,
+      "Recv2": 17
+    },
+    "final_registration": {
+      "Recv1": 160,
+      "Recv2": 160
+    },
+    "final_calibration": {
+      "Recv1": 35,
+      "Recv2": 34
+    },
+    "final_genuine": {
+      "Recv1": 5,
+      "Recv2": 5
+    },
+    "final_unknown": {
+      "Recv1": 5,
+      "Recv2": 5
+    }
+  },
+  "count_unit_by_role": {
+    "fit": "packet",
+    "dev_registration": "packet",
+    "dev_calibration": "packet",
+    "dev_genuine": "packet",
+    "dev_unknown": "packet",
+    "final_registration": "packet",
+    "final_calibration": "packet",
+    "final_genuine": "recording_interval",
+    "final_unknown": "recording_interval"
+  },
+  "official_dataset_url": "https://research.engr.oregonstate.edu/hamdaoui/RFFP-dataset/LoRa-Dataset/Diff_Receivers_Setup/Diff_Receivers_Setup_Indoor_DiffTx/",
+  "official_portal_url": "https://research.engr.oregonstate.edu/hamdaoui/RFFP-dataset/",
+  "official_paper_doi": "https://doi.org/10.1109/ACCESS.2021.3121606",
+  "anti_shortcut_slice": "steady up-chirp [64:-64] (L=896)"
+}
